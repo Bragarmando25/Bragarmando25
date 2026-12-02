@@ -2,9 +2,9 @@
 
 # Olá, eu sou o Armando Braga! 👋
 
-**Desenvolvimento de Software • Back-end • Sistemas Distribuídos • Ciência de Dados**
+**Desenvolvimento de Software Full Stack**
 
-Estudante de **Ciência da Computação na UENP**, com interesse em transformar ideias em software funcional, explorar diferentes arquiteturas e aplicar computação na resolução de problemas reais.
+Formando de **Ciência da Computação na UENP**, com interesse em transformar ideias em software funcional, explorar diferentes arquiteturas e aplicar computação na resolução de problemas reais.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/armando-braga-4169b2253/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bragaarmando25@gmail.com)
@@ -17,7 +17,7 @@ Estudante de **Ciência da Computação na UENP**, com interesse em transformar 
 ## 👨‍💻 Sobre mim
 
 - 🎓 **Ciência da Computação — Universidade Estadual do Norte do Paraná (UENP)**, com conclusão prevista para fevereiro de 2027.
-- 🧩 Tenho experiência acadêmica com **APIs, aplicações web e mobile, bancos de dados e visão computacional**.
+- 🧩 Tenho experiência acadêmica com **APIs, aplicações web e mobile, bancos de dados**.
 - 🌱 Busco aprofundar meus conhecimentos em **Java/Spring Boot, arquitetura de software, desenvolvimento de sistemas e visão computacional**.
 
 ---
